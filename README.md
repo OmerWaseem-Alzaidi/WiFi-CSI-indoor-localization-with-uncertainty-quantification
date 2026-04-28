@@ -184,9 +184,6 @@ Beyond standard localization metrics, this framework evaluates uncertainty quali
 │       decomposition_nexus_5.png
 │       decomposition_nic5300.png
 │
-├── results_summary.csv
-│       Full metrics table for all models and datasets
-│
 └── README.md
 ```
 
