@@ -233,7 +233,7 @@ pip install torch numpy pandas scipy scikit-learn matplotlib seaborn tqdm
 
 ### Running the notebook
 
-**Step 1** — Download the dataset from IEEE DataPort (DOI: 10.21227/x4mg-v364) and place both files in the same directory as the notebook:
+**Step 1** — Download the dataset from IEEE DataPort ([DOI: 10.21227/x4mg-v364](https://ieee-dataport.org/documents/wifi-csi-data-indoor-localization-using-nic5300-and-nexus-5) and place both files in the same directory as the notebook:
 
 ```
 Nexus5_CSI_Dtbase.csv
@@ -275,7 +275,7 @@ Recommended: NVIDIA GPU with at least 8GB VRAM. All five models on both datasets
 
 ## Hardware Used
 
-Training was performed on an NVIDIA GPU server (20GB VRAM, 100GB RAM) provided by Utenos kolegija. Initial experiments were run on Google Colab before migrating to the local GPU server for stable full runs.
+With GPU 1/2 A100 GPU, 20GB VRAM, 1/2 A100 GPU, 20GB VRAM. cschranz/gpu-jupyter
 
 ---
 
